@@ -1,0 +1,59 @@
+# 🏥 US Healthcare Data Analysis Using Excel
+
+## 📌 Project Overview
+- Analyzed **10,000 patient records** using Microsoft Excel.
+- Performed healthcare data analysis to identify trends in patient demographics, medical conditions, hospital admissions, and billing patterns.
+- Developed interactive dashboards and visual reports to transform raw healthcare data into meaningful insights.
+
+## 🎯 Project Objectives
+- 👥 Analyze patient demographics based on age, gender, and blood group.
+- 🩺 Identify the distribution of different medical conditions.
+- 🏥 Analyze hospital admission patterns across different admission types.
+- 💰 Evaluate average billing amounts across medical conditions.
+- 📊 Compare healthcare costs across insurance providers.
+- 💊 Examine medication and admission patterns.
+- 📅 Analyze admission dates and hospital stay duration.
+
+## 🛠️ Tools & Technologies
+- 📗 Microsoft Excel
+- 📊 PivotTables and Pivot Charts
+- 🔍 VLOOKUP and INDEX-MATCH
+- 🧮 IF, MAX, MATCH, RANK and CORREL functions
+- 🧹 Data Cleaning and Data Preparation
+- 📈 Data Analysis and Visualization
+- 🎨 Excel Dashboard Development
+
+## 📊 Key Analysis Performed
+- Disease Distribution by Patient Segment
+- Admission Type Analysis by Patient Segment
+- Average Billing Amount by Patient Segment
+- Blood Group vs. Medical Condition Analysis
+- Medical Condition vs. Admission Type
+- Average Billing Amount by Admission Type
+- Disease-wise Average Billing Analysis
+- Insurance Provider and Billing Comparison
+- Admission Duration Analysis
+- Medication and Admission Type Analysis
+
+## 💡 Key Insights & Outcomes
+- 📌 Analyzed 10,000 healthcare patient records.
+- 📊 Created multiple PivotTables and charts to identify healthcare trends.
+- 💰 Compared average billing amounts across different medical conditions.
+- 🏥 Examined admission patterns across Elective, Emergency, and Urgent categories.
+- 🔎 Applied Excel formulas for patient categorization, ranking, and analysis.
+- 📈 Developed dashboard visualizations for better reporting and decision-making.
+
+## 📷 Dashboard Preview
+
+![US Healthcare Dashboard](Dashboard/US_Healthcare_Dashboard.webp)
+
+## 📂 Project Files
+- 📁 Dataset – Healthcare patient records.
+- 📊 Dashboard – Excel dashboard visualizations.
+- 📗 Project Workbook – Complete Excel analysis and calculations.
+
+## 🏁 Conclusion
+This project demonstrates practical data analytics skills using Microsoft Excel, including data preparation, formula application, PivotTable analysis, healthcare cost analysis, and dashboard development.
+
+It helped transform raw healthcare data into meaningful insights to support data-driven decision-making.
+
